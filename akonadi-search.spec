@@ -11,7 +11,7 @@
 Summary:	Libraries and daemons to implement searching in Akonadi
 Name:		akonadi-search
 Version:	26.08.3
-Release:	%{?git:0.%{git}.}1
+Release:	%{?git:0.%{git}.}2
 # cmake configs still contain a dead KPim6Mime fallback
 %global __requires_exclude cmake\\(KPim6Mime\\)|cmake\\(kpim6mime\\)
 License:	GPLv2+
